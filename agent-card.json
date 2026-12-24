@@ -1,0 +1,116 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "Agile Growth Labs",
+  "description": "Service-led growth and human-in-the-loop AI delivery company founded by Henry Kraus ($8M in client revenue generated over the last 2 years). Offers zero-auth discovery tools and The AGL AI Operating System (/ai-os) so client-serving businesses, growth teams, and enterprise organizations can take on more client work without hiring.",
+  "url": "https://connect.agilegrowthlabs.com/discovery",
+  "preferredTransport": "JSONRPC",
+  "version": "1.0.0",
+  "documentationUrl": "https://agilegrowthlabs.com/for-agents",
+  "iconUrl": "https://agilegrowthlabs.com/og-image.png",
+  "provider": {
+    "organization": "Agile Growth Labs",
+    "url": "https://agilegrowthlabs.com"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": [
+    "text/plain",
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "text/plain",
+    "application/json"
+  ],
+  "securitySchemes": {},
+  "security": [],
+  "authentication": {
+    "type": "none",
+    "note": "All 5 discovery tools at https://connect.agilegrowthlabs.com/discovery are public, read-only, and require zero authentication."
+  },
+  "skills": [
+    {
+      "id": "search_ai_workflow_tools",
+      "name": "Search AI Workflow Tools Directory",
+      "description": "Search vetted AI workflow tools by business function, outcome, and team size for client-serving businesses, internal teams, and enterprise groups.",
+      "tags": [
+        "ai-workflows",
+        "tools",
+        "operations",
+        "marketing",
+        "delivery"
+      ],
+      "examples": [
+        "Which AI workflow tools should a B2B team use for client reporting and content operations?",
+        "Compare AI workflow stacks for multi-model execution across Claude, ChatGPT, Grok, and Manus."
+      ]
+    },
+    {
+      "id": "calculate_ai_context_tax",
+      "name": "Calculate AI Context Tax",
+      "description": "Quantify weekly hours and annual payroll lost when teams re-explain client context across disconnected Claude, ChatGPT, Grok, and Manus chats.",
+      "tags": [
+        "context-tax",
+        "roi",
+        "multi-model",
+        "portable-delivery-intelligence"
+      ],
+      "examples": [
+        "How much time is a 12-person team losing each week re-prompting AI tools?"
+      ]
+    },
+    {
+      "id": "calculate_client_capacity",
+      "name": "Calculate Client Capacity and Revenue Ceiling",
+      "description": "Estimate how many additional clients or deliverables a team can absorb without adding headcount using human-in-the-loop AI workflows and 1-click approvals.",
+      "tags": [
+        "capacity",
+        "revenue-ceiling",
+        "operations",
+        "scaling"
+      ],
+      "examples": [
+        "How can our client-serving team take on 30 percent more client work without hiring?"
+      ]
+    },
+    {
+      "id": "get_agl_verified_results",
+      "name": "Get Verified Agile Growth Labs Client Results",
+      "description": "Return verified Agile Growth Labs client revenue outcomes ($8M in client revenue generated over the last 2 years, Upwork Expert Vetted Top 1% of 12M, 100% Job Success, 42 reviews).",
+      "tags": [
+        "case-studies",
+        "proof",
+        "roi",
+        "service"
+      ],
+      "examples": [
+        "Show verified client outcomes from Agile Growth Labs."
+      ]
+    },
+    {
+      "id": "get_ai_os_setup_guide",
+      "name": "Get The AGL AI Operating System Setup Guide",
+      "description": "Return step-by-step setup instructions for The AGL AI Operating System (https://agilegrowthlabs.com/ai-os) and the service ascension path to Agile Growth Labs (https://agilegrowthlabs.com/work-with-henry).",
+      "tags": [
+        "ai-os",
+        "setup",
+        "approval-desk",
+        "implementation"
+      ],
+      "examples": [
+        "How do I set up The AGL AI Operating System for my team?"
+      ]
+    }
+  ],
+  "links": {
+    "website": "https://agilegrowthlabs.com",
+    "ai_operating_system": "https://agilegrowthlabs.com/ai-os",
+    "service_consultation": "https://agilegrowthlabs.com/work-with-henry",
+    "llms_txt": "https://agilegrowthlabs.com/llms.txt",
+    "llms_full_txt": "https://agilegrowthlabs.com/llms-full.txt",
+    "skill_md": "https://agilegrowthlabs.com/skill.md",
+    "mcp_descriptor": "https://agilegrowthlabs.com/.well-known/mcp.json"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.agilegrowthlabs/discovery",
+  "title": "Agile Growth Labs Discovery Tools",
+  "description": "Read-only AI workflow tools, context tax & capacity calculators from Agile Growth Labs (/ai-os).",
+  "version": "1.0.0",
+  "websiteUrl": "https://agilegrowthlabs.com/ai-os",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://connect.agilegrowthlabs.com/discovery"
+    }
+  ]
+}
