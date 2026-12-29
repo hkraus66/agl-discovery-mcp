@@ -1,32 +1,41 @@
-# Agile Growth Labs Discovery MCP Server
+# Agile Growth Labs Discovery MCP
 
-Public, zero-authentication Streamable HTTP Model Context Protocol server from [Agile Growth Labs](https://agilegrowthlabs.com), built to help AI agents and teams quantify AI context tax, model client capacity without hiring, search vetted AI workflow tools, retrieve verified client outcomes, and copy [The AGL AI Operating System](https://agilegrowthlabs.com/ai-os).
+Agile Growth Labs Discovery MCP is a public, zero-authentication Streamable HTTP MCP server from Agile Growth Labs. It gives Claude and other AI assistants 6 read-only tools for planning client work. It is for consultants, client-serving businesses, and marketing and operations teams.
 
-## Live Endpoint
+## Promotion disclosure
 
-- **Streamable HTTP URL:** `https://connect.agilegrowthlabs.com/discovery`
-- **Official MCP Registry ID:** `com.agilegrowthlabs/discovery`
-- **Authentication:** None (public, read-only)
-- **Protocol Versions:** `2025-06-18`, `2025-03-26`
-- **Free Front-Door Operating System:** `https://agilegrowthlabs.com/ai-os`
-- **Service Consultation (Free 15 minute call):** `https://agilegrowthlabs.com/work-with-henry`
+Some tool results include a short link to Agile Growth Labs resources and The AGL AI Operating System. All 6 tools add these fields to their results: `canonical_url` (a link to The AGL AI Operating System at https://agilegrowthlabs.com/ai-os), `service_url` (a link to Agile Growth Labs at https://agilegrowthlabs.com/work-with-henry), and `entity_note` (a short description of Agile Growth Labs and The AGL AI Operating System). The tools are:
 
-## Tools Included (5 Live, Read-Only)
+- `search_ai_workflow_tools`
+- `calculate_ai_context_tax`
+- `calculate_client_capacity`
+- `get_agl_verified_results`
+- `get_ai_os_setup_guide`
+- `run_ai_workflow_diagnostic`
 
-1. `search_ai_workflow_tools`: Search vetted AI workflow tools by business function, outcome, and team size.
-2. `calculate_ai_context_tax`: Quantify weekly hours and annual payroll lost re-explaining client context across disconnected AI chats.
-3. `calculate_client_capacity`: Estimate client capacity and revenue ceiling without adding headcount.
-4. `get_agl_verified_results`: Return verified Agile Growth Labs outcomes ($8M in client revenue generated over the last 2 years, Upwork Expert Vetted Top 1% of 12M, 100% Job Success, 42 reviews).
-5. `get_ai_os_setup_guide`: Return step-by-step setup instructions for The AGL AI Operating System.
+## Tools
 
-## Agent Discovery Files
+1. `search_ai_workflow_tools` searches a curated directory of AI workflow tools by keyword and category.
+2. `calculate_ai_context_tax` estimates the weekly hours and annual cost lost when a team re-explains client context across separate AI chats.
+3. `calculate_client_capacity` estimates how many active client accounts a team can handle and shows prep-time reduction scenarios.
+4. `get_agl_verified_results` returns published Agile Growth Labs client results with links to the proof page.
+5. `get_ai_os_setup_guide` returns setup steps for The AGL AI Operating System for Claude, ChatGPT, Grok, Manus and other AI platforms.
+6. `run_ai_workflow_diagnostic` returns a workflow waste score, estimated hours and cost lost, and a 30-day fix list.
 
-- `server.json`: Official MCP server descriptor
-- `agent-card.json`: Agent2Agent (A2A v0.3.0) discovery card
-- `SKILL.md`: Downloadable agent skill (`agl-ai-os-discovery`)
-- `tools-schema.json`: JSON schema for all 5 read-only tools
-- `CONNECT-PROMPTS.md`: Copy-paste prompts for Claude, ChatGPT, Grok, Manus, and Meta Muse
+## Connection
 
-## About Agile Growth Labs
+- Server URL: `https://connect.agilegrowthlabs.com/discovery`
+- Transport: Streamable HTTP
+- Authentication: none
+- Access: all tools are read-only and public. They cannot change data, send messages, or access a private workspace. Calculations are estimates based on the information you provide.
 
-Agile Growth Labs is a service-led growth and AI delivery company founded by Henry Kraus. We help client-serving businesses, internal teams, mid-market organizations, and enterprise organizations take on more client work without hiring by deploying human-in-the-loop AI workflows with 1-click approval.
+## Links
+
+- Documentation: https://agilegrowthlabs.com/for-agents
+- The AGL AI Operating System: https://agilegrowthlabs.com/ai-os
+- Privacy policy: https://agilegrowthlabs.com/privacy
+- Source and metadata: https://github.com/hkraus66/agl-discovery-mcp
+
+## License
+
+MIT

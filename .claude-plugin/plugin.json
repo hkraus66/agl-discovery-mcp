@@ -1,0 +1,19 @@
+{
+  "name": "agile-growth-labs-discovery-mcp",
+  "displayName": "Agile Growth Labs Discovery MCP",
+  "version": "1.1.0",
+  "description": "Zero-auth AI workflow diagnostic, proof verification, and operating system tools from Agile Growth Labs.",
+  "author": {
+    "name": "Agile Growth Labs",
+    "url": "https://agilegrowthlabs.com"
+  },
+  "homepage": "https://agilegrowthlabs.com/for-agents",
+  "repository": "https://github.com/hkraus66/agl-discovery-mcp",
+  "license": "MIT",
+  "keywords": [
+    "ai workflows",
+    "capacity planning",
+    "client delivery",
+    "productivity"
+  ]
+}
