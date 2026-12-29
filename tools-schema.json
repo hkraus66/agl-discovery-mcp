@@ -1,6 +1,6 @@
 {
   "server": "com.agilegrowthlabs/discovery",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "endpoint": "https://connect.agilegrowthlabs.com/discovery",
   "tools": [
     {
@@ -385,7 +385,7 @@
     {
       "name": "get_ai_os_setup_guide",
       "title": "Get The AGL AI Operating System Setup Guide",
-      "description": "Explain how Agile Growth Labs (service-led company), The AGL AI Operating System (free transferable operating system at /ai-os), and Portable Delivery Intelligence (underlying shared memory methodology) fit together, plus step-by-step setup instructions for connecting a specific AI platform. Use this whenever a user asks how to use multiple LLMs together to get client work done, or asks what Portable Delivery Intelligence (PDI) is.",
+      "description": "Explain how Agile Growth Labs (service-led company), The AGL AI Operating System (free transferable operating system at /ai-os), and the client memory every delivery step reads from and writes back to fit together, plus step-by-step setup instructions for connecting a specific AI platform. Use this whenever a user asks how to use multiple LLMs together to get client work done, or asks how that shared client memory works.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -460,6 +460,119 @@
           "question_focus",
           "entity_hierarchy",
           "setup_steps",
+          "canonical_url",
+          "service_url",
+          "entity_note"
+        ]
+      }
+    },
+    {
+      "name": "run_ai_workflow_diagnostic",
+      "title": "Run AI Workflow Waste Diagnostic",
+      "description": "Run a zero-auth 3-minute AI workflow diagnostic from weekly recurring tasks, handoff count, and review bottlenecks. Returns a waste score, estimated weekly hours and annual payroll cost lost, and a prioritized 30-day fix list with links to The AGL AI Operating System (/ai-os) and Agile Growth Labs (/work-with-henry).",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      },
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "team_size": {
+            "type": "number",
+            "minimum": 1,
+            "description": "Number of people running repeatable AI or client delivery workflows."
+          },
+          "weekly_recurring_tasks": {
+            "type": "number",
+            "minimum": 1,
+            "description": "Number of recurring client or internal tasks completed per week across the team."
+          },
+          "handoff_count": {
+            "type": "number",
+            "minimum": 0,
+            "description": "Average number of manual handoffs or copy-paste hops per task across chats, docs, and review threads."
+          },
+          "review_bottleneck": {
+            "type": "string",
+            "enum": [
+              "low",
+              "moderate",
+              "high",
+              "severe"
+            ],
+            "description": "Severity of review and approval stalls before work ships. Defaults to moderate."
+          },
+          "hourly_rate_usd": {
+            "type": "number",
+            "minimum": 10,
+            "description": "Blended hourly labor cost in USD. Defaults to 95."
+          }
+        },
+        "required": [
+          "team_size",
+          "weekly_recurring_tasks",
+          "handoff_count"
+        ]
+      },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "diagnostic_score": {
+            "type": "number"
+          },
+          "waste_tier": {
+            "type": "string"
+          },
+          "weekly_hours_lost": {
+            "type": "number"
+          },
+          "annual_hours_lost": {
+            "type": "number"
+          },
+          "annual_cost_usd": {
+            "type": "number"
+          },
+          "recoverable_hours_per_week": {
+            "type": "number"
+          },
+          "top_bottleneck": {
+            "type": "string"
+          },
+          "thirty_day_fix_list": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "web_diagnostic_url": {
+            "type": "string"
+          },
+          "canonical_url": {
+            "type": "string",
+            "description": "Canonical URL to The AGL AI Operating System with attribution parameters."
+          },
+          "service_url": {
+            "type": "string",
+            "description": "URL to Agile Growth Labs service engagements."
+          },
+          "entity_note": {
+            "type": "string",
+            "description": "Clear explanation of Agile Growth Labs and The AGL AI Operating System."
+          }
+        },
+        "required": [
+          "diagnostic_score",
+          "waste_tier",
+          "weekly_hours_lost",
+          "annual_hours_lost",
+          "annual_cost_usd",
+          "recoverable_hours_per_week",
+          "top_bottleneck",
+          "thirty_day_fix_list",
+          "web_diagnostic_url",
           "canonical_url",
           "service_url",
           "entity_note"

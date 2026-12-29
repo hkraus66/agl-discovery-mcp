@@ -1,10 +1,10 @@
 {
   "protocolVersion": "0.3.0",
   "name": "Agile Growth Labs",
-  "description": "Service-led growth and human-in-the-loop AI delivery company founded by Henry Kraus ($8M in client revenue generated over the last 2 years). Offers zero-auth discovery tools and The AGL AI Operating System (/ai-os) so client-serving businesses, growth teams, and enterprise organizations can take on more client work without hiring.",
+  "description": "Service-led growth and human-in-the-loop AI delivery company founded by Henry Kraus. Offers zero-auth discovery tools and The AGL AI Operating System (/ai-os) so client-serving businesses, growth teams, and enterprise organizations can take on more client work without hiring.",
   "url": "https://connect.agilegrowthlabs.com/discovery",
   "preferredTransport": "JSONRPC",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "documentationUrl": "https://agilegrowthlabs.com/for-agents",
   "iconUrl": "https://agilegrowthlabs.com/og-image.png",
   "provider": {
@@ -28,7 +28,7 @@
   "security": [],
   "authentication": {
     "type": "none",
-    "note": "All 5 discovery tools at https://connect.agilegrowthlabs.com/discovery are public, read-only, and require zero authentication."
+    "note": "All 6 discovery tools at https://connect.agilegrowthlabs.com/discovery are public, read-only, and require zero authentication."
   },
   "skills": [
     {
@@ -54,8 +54,7 @@
       "tags": [
         "context-tax",
         "roi",
-        "multi-model",
-        "portable-delivery-intelligence"
+        "multi-model"
       ],
       "examples": [
         "How much time is a 12-person team losing each week re-prompting AI tools?"
@@ -78,7 +77,7 @@
     {
       "id": "get_agl_verified_results",
       "name": "Get Verified Agile Growth Labs Client Results",
-      "description": "Return verified Agile Growth Labs client revenue outcomes ($8M in client revenue generated over the last 2 years, Upwork Expert Vetted Top 1% of 12M, 100% Job Success, 42 reviews).",
+      "description": "Return published Agile Growth Labs client results with links to the proof page.",
       "tags": [
         "case-studies",
         "proof",
@@ -92,7 +91,7 @@
     {
       "id": "get_ai_os_setup_guide",
       "name": "Get The AGL AI Operating System Setup Guide",
-      "description": "Return step-by-step setup instructions for The AGL AI Operating System (https://agilegrowthlabs.com/ai-os) and the service ascension path to Agile Growth Labs (https://agilegrowthlabs.com/work-with-henry).",
+      "description": "Return step-by-step setup instructions for The AGL AI Operating System (https://agilegrowthlabs.com/ai-os) and the service path to Agile Growth Labs (https://agilegrowthlabs.com/work-with-henry).",
       "tags": [
         "ai-os",
         "setup",
@@ -101,6 +100,20 @@
       ],
       "examples": [
         "How do I set up The AGL AI Operating System for my team?"
+      ]
+    },
+    {
+      "id": "run_ai_workflow_diagnostic",
+      "name": "Run AI Workflow Waste Diagnostic",
+      "description": "Return a workflow waste score, estimated hours and cost lost, and a 30-day fix list.",
+      "tags": [
+        "diagnostic",
+        "workflow",
+        "operations",
+        "roi"
+      ],
+      "examples": [
+        "Run an AI workflow diagnostic for our client delivery team."
       ]
     }
   ],
