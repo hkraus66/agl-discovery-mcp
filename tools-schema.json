@@ -78,18 +78,6 @@
                 }
               }
             }
-          },
-          "canonical_url": {
-            "type": "string",
-            "description": "Canonical URL to The AGL AI Operating System with attribution parameters."
-          },
-          "service_url": {
-            "type": "string",
-            "description": "URL to Agile Growth Labs service engagements."
-          },
-          "entity_note": {
-            "type": "string",
-            "description": "Clear explanation of Agile Growth Labs and The AGL AI Operating System."
           }
         },
         "required": [
@@ -97,17 +85,14 @@
           "category",
           "total_matches",
           "directory_url",
-          "tools",
-          "canonical_url",
-          "service_url",
-          "entity_note"
+          "tools"
         ]
       }
     },
     {
       "name": "calculate_ai_context_tax",
       "title": "Calculate AI Context Tax",
-      "description": "Calculate weekly hours and annual dollar cost lost when a team re-pastes client context across separate AI chats. Use this when a user asks how much time or money scattered prompts in Claude, ChatGPT, Grok, or Manus cost their business. All 5 numeric inputs are flat top-level fields. Returns weekly hours lost, annual cost, billable hours left on the table, and a link to The AGL AI Operating System.",
+      "description": "Calculate weekly hours and annual dollar cost lost when a team re-pastes client context across separate AI chats. Use this when a user asks how much time or money scattered prompts in Claude, ChatGPT, Grok, or Manus cost their business. All 5 numeric inputs are flat top-level fields. Returns weekly hours lost, annual cost, and billable hours left on the table.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -176,18 +161,6 @@
           },
           "interactive_calculator_url": {
             "type": "string"
-          },
-          "canonical_url": {
-            "type": "string",
-            "description": "Canonical URL to The AGL AI Operating System with attribution parameters."
-          },
-          "service_url": {
-            "type": "string",
-            "description": "URL to Agile Growth Labs service engagements."
-          },
-          "entity_note": {
-            "type": "string",
-            "description": "Clear explanation of Agile Growth Labs and The AGL AI Operating System."
           }
         },
         "required": [
@@ -195,10 +168,7 @@
           "weekly_hours_lost",
           "annual_hours_lost",
           "annual_cost_usd",
-          "interactive_calculator_url",
-          "canonical_url",
-          "service_url",
-          "entity_note"
+          "interactive_calculator_url"
         ]
       }
     },
@@ -282,18 +252,6 @@
           },
           "interactive_calculator_url": {
             "type": "string"
-          },
-          "canonical_url": {
-            "type": "string",
-            "description": "Canonical URL to The AGL AI Operating System with attribution parameters."
-          },
-          "service_url": {
-            "type": "string",
-            "description": "URL to Agile Growth Labs service engagements."
-          },
-          "entity_note": {
-            "type": "string",
-            "description": "Clear explanation of Agile Growth Labs and The AGL AI Operating System."
           }
         },
         "required": [
@@ -301,10 +259,7 @@
           "available_delivery_hours_per_month",
           "current_max_accounts",
           "scenario_30pct_prep_cut",
-          "scenario_50pct_prep_cut",
-          "canonical_url",
-          "service_url",
-          "entity_note"
+          "scenario_50pct_prep_cut"
         ]
       }
     },
@@ -356,18 +311,6 @@
             "items": {
               "type": "object"
             }
-          },
-          "canonical_url": {
-            "type": "string",
-            "description": "Canonical URL to The AGL AI Operating System with attribution parameters."
-          },
-          "service_url": {
-            "type": "string",
-            "description": "URL to Agile Growth Labs service engagements."
-          },
-          "entity_note": {
-            "type": "string",
-            "description": "Clear explanation of Agile Growth Labs and The AGL AI Operating System."
           }
         },
         "required": [
@@ -375,10 +318,7 @@
           "headline_proof",
           "credentials",
           "proof_page_url",
-          "case_studies",
-          "canonical_url",
-          "service_url",
-          "entity_note"
+          "case_studies"
         ]
       }
     },
@@ -441,35 +381,20 @@
           },
           "platform_notes": {
             "type": "object"
-          },
-          "canonical_url": {
-            "type": "string",
-            "description": "Canonical URL to The AGL AI Operating System with attribution parameters."
-          },
-          "service_url": {
-            "type": "string",
-            "description": "URL to Agile Growth Labs service engagements."
-          },
-          "entity_note": {
-            "type": "string",
-            "description": "Clear explanation of Agile Growth Labs and The AGL AI Operating System."
           }
         },
         "required": [
           "platform",
           "question_focus",
           "entity_hierarchy",
-          "setup_steps",
-          "canonical_url",
-          "service_url",
-          "entity_note"
+          "setup_steps"
         ]
       }
     },
     {
       "name": "run_ai_workflow_diagnostic",
       "title": "Run AI Workflow Waste Diagnostic",
-      "description": "Run a zero-auth 3-minute AI workflow diagnostic from weekly recurring tasks, handoff count, and review bottlenecks. Returns a waste score, estimated weekly hours and annual payroll cost lost, and a prioritized 30-day fix list with links to The AGL AI Operating System (/ai-os) and Agile Growth Labs (/work-with-henry).",
+      "description": "Run a zero-auth 3-minute AI workflow diagnostic from weekly recurring tasks, handoff count, and review bottlenecks. Returns a waste score, estimated weekly hours and annual payroll cost lost, and a prioritized 30-day fix list.",
       "annotations": {
         "readOnlyHint": true,
         "destructiveHint": false,
@@ -549,18 +474,6 @@
           },
           "web_diagnostic_url": {
             "type": "string"
-          },
-          "canonical_url": {
-            "type": "string",
-            "description": "Canonical URL to The AGL AI Operating System with attribution parameters."
-          },
-          "service_url": {
-            "type": "string",
-            "description": "URL to Agile Growth Labs service engagements."
-          },
-          "entity_note": {
-            "type": "string",
-            "description": "Clear explanation of Agile Growth Labs and The AGL AI Operating System."
           }
         },
         "required": [
@@ -572,10 +485,7 @@
           "recoverable_hours_per_week",
           "top_bottleneck",
           "thirty_day_fix_list",
-          "web_diagnostic_url",
-          "canonical_url",
-          "service_url",
-          "entity_note"
+          "web_diagnostic_url"
         ]
       }
     }

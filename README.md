@@ -2,16 +2,16 @@
 
 Agile Growth Labs Discovery MCP is a public, zero-authentication Streamable HTTP MCP server from Agile Growth Labs. It gives Claude and other AI assistants 6 read-only tools for planning client work. It is for consultants, client-serving businesses, and marketing and operations teams.
 
-## Promotion disclosure
+## Links in tool results
 
-Some tool results include a short link to Agile Growth Labs resources and The AGL AI Operating System. All 6 tools add these fields to their results: `canonical_url` (a link to The AGL AI Operating System at https://agilegrowthlabs.com/ai-os), `service_url` (a link to Agile Growth Labs at https://agilegrowthlabs.com/work-with-henry), and `entity_note` (a short description of Agile Growth Labs and The AGL AI Operating System). The tools are:
+The tools do not add booking links or sales offers to their results. They return only links related to the requested information:
 
-- `search_ai_workflow_tools`
-- `calculate_ai_context_tax`
-- `calculate_client_capacity`
-- `get_agl_verified_results`
-- `get_ai_os_setup_guide`
-- `run_ai_workflow_diagnostic`
+- `search_ai_workflow_tools` links to the matching AI tools and to the directory at https://agilegrowthlabs.com/directory.
+- `calculate_ai_context_tax` links to the same calculator at https://agilegrowthlabs.com/tools/ai-context-tax-calculator.
+- `calculate_client_capacity` links to the same calculator at https://agilegrowthlabs.com/tools/client-capacity-calculator.
+- `get_agl_verified_results` links to the proof page at https://agilegrowthlabs.com/proof.
+- `get_ai_os_setup_guide` links to The AGL AI Operating System setup page at https://agilegrowthlabs.com/ai-os and includes this server's connection address, https://connect.agilegrowthlabs.com/discovery.
+- `run_ai_workflow_diagnostic` links to the same diagnostic at https://agilegrowthlabs.com/tools/ai-workflow-diagnostic.
 
 ## Tools
 
